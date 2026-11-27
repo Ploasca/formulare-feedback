@@ -33,6 +33,10 @@ Foile „HidroMap - Sesizări”, „HidroMap - Evaluări”, „PompierASIST - 
 se creează singure la primul răspuns.
 La fiecare sesizare nouă primiți un e-mail la proiecteisupopa@gmail.com (`NOTIFY_EMAIL` din `Code.gs`) (se poate opri din `Code.gs`, `NOTIFY_TABS`).
 
+Foaia **„Rezumat”** (prima din tabel) se reface singură la fiecare răspuns: total pe aplicație,
+media stelelor, numărul pe variante și ultimele sesizări. Manual: meniul **Feedback → Actualizează rezumatul**.
+Rândurile la care Subunitatea începe cu „TEST” nu sunt numărate.
+
 > Dacă schimbați ulterior `Code.gs`: **Implementare → Gestionați implementările → creion →
 > Versiune: Versiune nouă → Implementați**. Așa adresa rămâne aceeași.
 
