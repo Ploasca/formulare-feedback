@@ -7,7 +7,7 @@ var CONFIG = {
   // Tab-urile pentru care primiți e-mail la fiecare răspuns nou (gol = fără e-mail).
   NOTIFY_TABS: ['sesizare'],
   // Adresa de notificare; gol = contul care a publicat scriptul.
-  NOTIFY_EMAIL: '',
+  NOTIFY_EMAIL: 'proiecteisupopa@gmail.com',
   // Răspunsurile trimise mai repede de atât sunt considerate roboți.
   MIN_FILL_MS: 3000,
   // Limită de siguranță: maximum de răspunsuri acceptate pe minut (toate formularele).

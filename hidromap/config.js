@@ -10,7 +10,7 @@ var TIP_PROPUNERE = 'O propunere de îmbunătățire';
 window.FORM_CONFIG = {
   app: 'HidroMap',
   // Adresa „Aplicație web” din Google Apps Script (vezi README.md). Gol = mod de probă.
-  endpoint: '',
+  endpoint: 'https://script.google.com/macros/s/AKfycbyw_Q14yPPdf_lDfiyEFbOkUdjAicOdx0yCaZjkxaotjufoEXd_gR5fHH1g2I2Unaah/exec',
 
   pageTitle: 'HidroMap · Sesizări și evaluare',
   kicker: 'Formular de feedback',

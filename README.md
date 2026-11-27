@@ -6,6 +6,7 @@ Răspunsurile ajung într-un tabel Google Sheets, printr-un script Google.
 ```
 assets/          stil și cod comun (form.css, form.js)
 hidromap/        formularul HidroMap: config.js (întrebări), banner.svg, icon.svg
+pompierasist/    formularul PompierASIST (aceeași structură)
 apps-script/     Code.gs – scriptul care scrie răspunsurile în tabel
 ```
 
@@ -26,10 +27,11 @@ apps-script/     Code.gs – scriptul care scrie răspunsurile în tabel
    - **Cine are acces:** Oricine.
    - Apăsați **Implementați** și acceptați permisiunile (contul dumneavoastră → Permiteți).
 5. Copiați **adresa URL a aplicației web** (se termină cu `/exec`).
-6. Deschideți `hidromap/config.js` și puneți adresa între ghilimele la `endpoint: ''`.
+6. Deschideți `hidromap/config.js` **și** `pompierasist/config.js` și puneți aceeași adresă între ghilimele la `endpoint: ''`.
 
-Foile „HidroMap - Sesizări” și „HidroMap - Evaluări” se creează singure la primul răspuns.
-La fiecare sesizare nouă primiți un e-mail (se poate opri din `Code.gs`, `NOTIFY_TABS`).
+Foile „HidroMap - Sesizări”, „HidroMap - Evaluări”, „PompierASIST - Sesizări” și „PompierASIST - Evaluări”
+se creează singure la primul răspuns.
+La fiecare sesizare nouă primiți un e-mail la proiecteisupopa@gmail.com (`NOTIFY_EMAIL` din `Code.gs`) (se poate opri din `Code.gs`, `NOTIFY_TABS`).
 
 > Dacă schimbați ulterior `Code.gs`: **Implementare → Gestionați implementările → creion →
 > Versiune: Versiune nouă → Implementați**. Așa adresa rămâne aceeași.
@@ -37,13 +39,15 @@ La fiecare sesizare nouă primiți un e-mail (se poate opri din `Code.gs`, `NOTI
 ## Pasul 2 – Publicarea pe GitHub Pages
 
 1. Pe **github.com** → **New repository** → nume `formulare-feedback`, **Public** → Create.
-2. **Add file → Upload files** → trageți în pagină dosarele `assets`, `hidromap` și fișierul
+2. **Add file → Upload files** → trageți în pagină dosarele `assets`, `hidromap`, `pompierasist` și fișierul
    `README.md` (fără `apps-script`, nu e nevoie) → **Commit changes**.
 3. **Settings → Pages** → Source: **Deploy from a branch** → Branch: **main**, dosar **/ (root)** → Save.
 4. După 1–2 minute formularul e la:
    `https://<utilizator>.github.io/formulare-feedback/hidromap/`
 
-Linkuri directe pe tab (bune pentru coduri QR):
+PompierASIST: `https://<utilizator>.github.io/formulare-feedback/pompierasist/`
+
+Linkuri directe pe tab (bune pentru coduri QR; la fel cu `/pompierasist/`):
 - `…/hidromap/#sesizare`
 - `…/hidromap/#evaluare`
 
